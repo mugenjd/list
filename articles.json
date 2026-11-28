@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-11-28T00:03:22.904583+00:00",
+  "updated_at": "2026-11-28T22:31:16.786873+00:00",
   "site_count": 154,
   "article_count": 737,
   "articles": [
+    {
+      "title": "[グラブル]11月の闇古戦場、お疲れさまでした(｀･ω･´)ゞ",
+      "url": "https://0saft.blog.fc2.com/blog-entry-12759.html",
+      "site": "ネームレスゼロ",
+      "site_url": "https://0saft.blog.fc2.com/",
+      "published": "2026-11-28T06:28:37+00:00",
+      "source": "RSS",
+      "id": "a7bdd516392b4cb4"
+    },
+    {
+      "title": "ZAF氏？！",
+      "url": "http://samsara01.blog.fc2.com/blog-entry-30658.html",
+      "site": "MUGEN神キャラ置き場",
+      "site_url": "http://samsara01.blog.fc2.com/",
+      "published": "2026-11-28T02:43:53+00:00",
+      "source": "RSS",
+      "id": "6a5214e8e9e296f0"
+    },
     {
       "title": "削りタゲオンリー神ランク大会 part13",
       "url": "https://monsoon08.livedoor.blog/archives/31947504.html",
@@ -103,13 +121,13 @@
       "id": "47748077f7c449a6"
     },
     {
-      "title": "[グラブル]十天衆超越とのんびりできない十天衆戦記",
-      "url": "https://0saft.blog.fc2.com/blog-entry-12754.html",
-      "site": "ネームレスゼロ",
-      "site_url": "https://0saft.blog.fc2.com/",
-      "published": "2026-11-21T05:05:19+00:00",
+      "title": "【MUGEN】単騎無双vs数の暴力 New Battle Part2【単騎VS数FWリスペクト",
+      "url": "http://blog.livedoor.jp/dotzone/archives/49082700.html",
+      "site": "立て札",
+      "site_url": "http://blog.livedoor.jp/dotzone/",
+      "published": "2026-11-20T14:15:46+00:00",
       "source": "RSS",
-      "id": "ec08e9488cf07293"
+      "id": "204fbe450328172f"
     },
     {
       "title": "混沌久那妓更新&公開先移転",
@@ -409,15 +427,6 @@
       "id": "1411db29b505cc14"
     },
     {
-      "title": "【MUGEN】 きぼぜつSG ～反転する絶望、逆襲の希望～ Part.11",
-      "url": "http://samsara01.blog.fc2.com/blog-entry-30653.html",
-      "site": "MUGEN神キャラ置き場",
-      "site_url": "http://samsara01.blog.fc2.com/",
-      "published": "2026-10-30T10:27:38+00:00",
-      "source": "RSS",
-      "id": "f5127e5d313c022d"
-    },
-    {
       "title": "ツール（？）更新しました。（WinMUGEN専用zlib）",
       "url": "https://halkaze.fc2.net/blog-entry-78.html",
       "site": "Experīmentum et Error",
@@ -425,15 +434,6 @@
       "published": "2026-10-26T13:18:22+00:00",
       "source": "RSS",
       "id": "13a7c02484acc034"
-    },
-    {
-      "title": "getuploader",
-      "url": "http://blog.livedoor.jp/dotzone/archives/49072953.html",
-      "site": "立て札",
-      "site_url": "http://blog.livedoor.jp/dotzone/",
-      "published": "2026-10-26T10:57:56+00:00",
-      "source": "RSS",
-      "id": "f0a8ab7aaa113a3a"
     },
     {
       "title": "制作物置き場2を新設しました！",
