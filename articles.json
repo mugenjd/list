@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-11-29T22:42:31.257193+00:00",
+  "updated_at": "2026-12-01T06:51:01.375754+00:00",
   "site_count": 154,
   "article_count": 737,
   "articles": [
+    {
+      "title": "更新",
+      "url": "https://monsoon08.livedoor.blog/archives/31959732.html",
+      "site": "気ままな風",
+      "site_url": "https://monsoon08.livedoor.blog/",
+      "published": "2026-11-30T14:25:48+00:00",
+      "source": "RSS",
+      "id": "12b0b20e1ec40fad"
+    },
+    {
+      "title": "冬の子／更新版23",
+      "url": "https://bubbleisland.hatenablog.com/entry/2026/11/30/225855",
+      "site": "長閑な島の最果て",
+      "site_url": "https://bubbleisland.hatenablog.com/",
+      "published": "2026-11-30T13:58:55+00:00",
+      "source": "RSS",
+      "id": "014fc1ed1b6cbb2b"
+    },
     {
       "title": "【MUGEN】美形会議主催！狂上位4vs4チームバトル part5",
       "url": "http://samsara01.blog.fc2.com/blog-entry-30661.html",
@@ -209,15 +227,6 @@
       "published": "2026-11-20T14:15:46+00:00",
       "source": "RSS",
       "id": "204fbe450328172f"
-    },
-    {
-      "title": "混沌久那妓更新&公開先移転",
-      "url": "https://monsoon08.livedoor.blog/archives/31868702.html",
-      "site": "気ままな風",
-      "site_url": "https://monsoon08.livedoor.blog/",
-      "published": "2026-11-20T13:19:41+00:00",
-      "source": "RSS",
-      "id": "bf1973baf374868c"
     },
     {
       "title": "十二絢嵐も見なくなったけど別に戦えないほど弱いとは思えず",
@@ -1541,15 +1550,6 @@
       "published": "2025-11-30T15:00:03+00:00",
       "source": "RSS",
       "id": "a3b89007dc6c6be4"
-    },
-    {
-      "title": "冬の子／更新版22",
-      "url": "https://bubbleisland.hatenablog.com/entry/2025/11/24/170037",
-      "site": "長閑な島の最果て",
-      "site_url": "https://bubbleisland.hatenablog.com/",
-      "published": "2025-11-24T08:00:37+00:00",
-      "source": "RSS",
-      "id": "63ab6eca28448d92"
     },
     {
       "title": "死貴更新 v0.99",
