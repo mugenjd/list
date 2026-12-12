@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-11T08:05:23.839924+00:00",
+  "updated_at": "2026-12-12T08:14:01.043732+00:00",
   "site_count": 154,
   "article_count": 737,
   "articles": [
+    {
+      "title": "[ブルアカ]引継ぎせず引退するか、引き継いで続けるか迷っている話",
+      "url": "https://0saft.blog.fc2.com/blog-entry-12768.html",
+      "site": "ネームレスゼロ",
+      "site_url": "https://0saft.blog.fc2.com/",
+      "published": "2026-12-11T12:44:03+00:00",
+      "source": "RSS",
+      "id": "2ae5c8b16f73eb42"
+    },
     {
       "title": "削りタゲオンリー神ランク大会 part17",
       "url": "https://monsoon08.livedoor.blog/archives/31993630.html",
@@ -101,15 +110,6 @@
       "published": "2026-12-06T13:51:19+00:00",
       "source": "RSS",
       "id": "13292d69e3e4c439"
-    },
-    {
-      "title": "[Steam]多数の武器から機体アセンブリ、大量の敵に立ち向かう全方位STG 「ARCS」のプレイ感想",
-      "url": "https://0saft.blog.fc2.com/blog-entry-12763.html",
-      "site": "ネームレスゼロ",
-      "site_url": "https://0saft.blog.fc2.com/",
-      "published": "2026-12-05T13:21:53+00:00",
-      "source": "RSS",
-      "id": "2902fda94c107f1f"
     },
     {
       "title": "新旧連闘をここでまとめて",
