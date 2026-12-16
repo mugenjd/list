@@ -107,7 +107,7 @@ OK RSS	http://blackcurl.blog.fc2.com	http://blackcurl.blog.fc2.com/?xml	5
 OK RSS	https://aya0yukichi.fc2.net	https://aya0yukichi.fc2.net/?xml	5
 OK RSS	http://aroi422.blog.fc2.com	http://aroi422.blog.fc2.com/?xml	5
 OK RSS	http://kyouti.blog17.fc2.com	http://kyouti.blog17.fc2.com/?xml	5
-OK RSS	https://kontonnokotowari.blog.jp	https://kontonnokotowari.blog.jp/index.rdf	8
+OK RSS	https://kontonnokotowari.blog.jp	https://kontonnokotowari.blog.jp/index.rdf	9
 OK RSS	http://celesta162.blog38.fc2.com	http://celesta162.blog38.fc2.com/?xml	5
 OK RSS	http://whiteredmoon2.blog.fc2.com	http://whiteredmoon2.blog.fc2.com/?xml	5
 OK RSS	http://minormugen.blog.fc2.com	http://minormugen.blog.fc2.com/?xml	5
