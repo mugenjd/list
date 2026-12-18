@@ -6,7 +6,7 @@ OK RSS	https://bubbleisland.hatenablog.com	https://bubbleisland.hatenablog.com/f
 OK RSS	https://unitokagaming8528.fc2.net	https://unitokagaming8528.fc2.net/?xml	5
 OK RSS	https://ameblo.jp/emeruda/atom.xml	https://ameblo.jp/emeruda/atom.xml	10
 OK RSS	https://optica.livedoor.blog	https://optica.livedoor.blog/index.rdf	9
-OK RSS	https://oromizudaisuki.hatenablog.com	https://oromizudaisuki.hatenablog.com/feed	7
+OK RSS	https://oromizudaisuki.hatenablog.com	https://oromizudaisuki.hatenablog.com/feed	8
 OK RSS	https://momoma.hatenablog.com	https://momoma.hatenablog.com/feed	28
 OK RSS	https://oromizudaisuki.blog.fc2.com	https://oromizudaisuki.blog.fc2.com/?xml	5
 OK RSS	https://monsoon08.livedoor.blog	https://monsoon08.livedoor.blog/index.rdf	8
@@ -21,7 +21,7 @@ OK RSS	https://0saft.blog.fc2.com	https://0saft.blog.fc2.com/?xml	10
 OK RSS	https://egretnomugen.livedoor.blog	https://egretnomugen.livedoor.blog/index.rdf	7
 OK RSS	https://unknown37564.blog.jp	https://unknown37564.blog.jp/index.rdf	9
 OK RSS	https://mugenmk.fc2.net	https://mugenmk.fc2.net/?xml	5
-OK RSS	http://blog.livedoor.jp/cjj_like/	http://blog.livedoor.jp/cjj_like/index.rdf	7
+OK RSS	http://blog.livedoor.jp/cjj_like/	http://blog.livedoor.jp/cjj_like/index.rdf	8
 OK RSS	https://seki-rou.hateblo.jp	https://seki-rou.hateblo.jp/feed	30
 OK RSS	http://kannatsuki0514.blog.fc2.com	https://kannatsuki0514.blog.fc2.com/?xml	5
 OK RSS	https://project-ktilde.blog.jp	https://project-ktilde.blog.jp/index.rdf	8
