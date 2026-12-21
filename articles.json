@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-20T20:02:36.720051+00:00",
+  "updated_at": "2026-12-21T23:02:06.787713+00:00",
   "site_count": 154,
   "article_count": 737,
   "articles": [
+    {
+      "title": "【mugen】Short time-Defeat Challenge",
+      "url": "http://ltpgp.blog.fc2.com/blog-entry-219.html",
+      "site": "Powerlessの貧弱mugenキャラ置き場",
+      "site_url": "http://ltpgp.blog.fc2.com/",
+      "published": "2026-12-21T13:54:45+00:00",
+      "source": "RSS",
+      "id": "a366266bf3f2a8f5"
+    },
+    {
+      "title": "【MUGEN】純粋に視聴者さんを信じてみた狂下位シングルランセレ大会 part6",
+      "url": "http://samsara01.blog.fc2.com/blog-entry-30676.html",
+      "site": "MUGEN神キャラ置き場",
+      "site_url": "http://samsara01.blog.fc2.com/",
+      "published": "2026-12-21T11:15:29+00:00",
+      "source": "RSS",
+      "id": "6f837687dde4c865"
+    },
+    {
+      "title": "[グラブル]ただいま！　グランブルファンタジー",
+      "url": "https://0saft.blog.fc2.com/blog-entry-12772.html",
+      "site": "ネームレスゼロ",
+      "site_url": "https://0saft.blog.fc2.com/",
+      "published": "2026-12-21T10:59:55+00:00",
+      "source": "RSS",
+      "id": "764aaa20ed18395f"
+    },
+    {
+      "title": "振り返ると結構イロモノ？多いな俺",
+      "url": "https://seki-rou.hateblo.jp/entry/2026/12/21/170714",
+      "site": "seki-rouの謎の地下室",
+      "site_url": "https://seki-rou.hateblo.jp/",
+      "published": "2026-12-21T08:07:14+00:00",
+      "source": "RSS",
+      "id": "23f054b46868dfe6"
+    },
     {
       "title": "Short time-Defeat Challengeの感想",
       "url": "https://oromizudaisuki.hatenablog.com/entry/2026/12/20/232304",
@@ -229,15 +265,6 @@
       "id": "52e67cdb74277616"
     },
     {
-      "title": "【MUGEN】純粋に視聴者さんを信じてみた狂下位シングルランセレ大会 part4",
-      "url": "http://samsara01.blog.fc2.com/blog-entry-30671.html",
-      "site": "MUGEN神キャラ置き場",
-      "site_url": "http://samsara01.blog.fc2.com/",
-      "published": "2026-12-15T11:02:38+00:00",
-      "source": "RSS",
-      "id": "e52965b3bd89c66a"
-    },
-    {
       "title": "【MUGEN】美形会議主催！狂上位4vs4チームバトル part11 & part12, 【MUGEN】ショートで終わる！MUGENハイスピードサーキット【Part.4】",
       "url": "https://nightofglory.blog.fc2.com/blog-entry-240.html",
       "site": "栄光なる夜の幻想世界",
@@ -317,15 +344,6 @@
       "published": "2026-12-10T12:53:52+00:00",
       "source": "RSS",
       "id": "33b95a08adb6b8e8"
-    },
-    {
-      "title": "[グラブル]グラブルのない日常",
-      "url": "https://0saft.blog.fc2.com/blog-entry-12767.html",
-      "site": "ネームレスゼロ",
-      "site_url": "https://0saft.blog.fc2.com/",
-      "published": "2026-12-10T12:30:46+00:00",
-      "source": "RSS",
-      "id": "e81baa568edbbe8b"
     },
     {
       "title": "新旧連闘をここでまとめて",
@@ -497,15 +515,6 @@
       "published": "2026-11-14T10:49:42+00:00",
       "source": "RSS",
       "id": "598e78f0e54a1ebd"
-    },
-    {
-      "title": "なんかいた動く石像モドキ",
-      "url": "https://seki-rou.hateblo.jp/entry/2026/11/14/155611",
-      "site": "seki-rouの謎の地下室",
-      "site_url": "https://seki-rou.hateblo.jp/",
-      "published": "2026-11-14T06:56:11+00:00",
-      "source": "RSS",
-      "id": "f15c059dbc9fe472"
     },
     {
       "title": "【MUGEN】美形会議主催！狂上位4vs4チームバトル 参加者一覧",
@@ -1019,15 +1028,6 @@
       "published": "2026-07-20T14:16:00+00:00",
       "source": "RSS",
       "id": "7d8492e28c54985a"
-    },
-    {
-      "title": "廃滅者セト　修正更新",
-      "url": "http://ltpgp.blog.fc2.com/blog-entry-214.html",
-      "site": "Powerlessの貧弱mugenキャラ置き場",
-      "site_url": "http://ltpgp.blog.fc2.com/",
-      "published": "2026-07-18T02:30:39+00:00",
-      "source": "RSS",
-      "id": "589b995dfbe4830e"
     },
     {
       "title": "ヤミナベ検証の感想",
